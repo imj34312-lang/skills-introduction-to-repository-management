@@ -1,0 +1,6 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @imj34312-lang
+/src/backend/database.py      @imj34312-lang
+/src/backend/routers/auth.py  @imj34312-lang
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @imj34312-lang
